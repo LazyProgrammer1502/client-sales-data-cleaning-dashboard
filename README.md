@@ -3,6 +3,8 @@
 Cleaned and analyzed 5,150 rows of raw client sales data in Excel, with all cleaning
 steps saved in Power Query so new data can be refreshed automatically.
 
+![Client Sales Dashboard](dashboard.png)
+
 ## Cleaning (Power Query)
 - Removed duplicate Order IDs: 5,150 rows → 5,000 orders
 - Fixed mixed date formats (dd/mm/yyyy and mm/dd/yyyy in one column).
